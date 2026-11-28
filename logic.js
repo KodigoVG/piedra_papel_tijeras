@@ -84,15 +84,15 @@ function getWinner(usuario, computadora){
     }
 
     if (usuario > computadora){
-        return `Gano el usuario`
+        return `Gano el usuario. computadora: ${computadora} puntos usuario ${usuario}`
     }
 
     else if (usuario < computadora){
-        return `Gano la computadora`
+        return `Gano la computadora computadora: ${computadora} puntos usuario ${usuario}`
     }
 
     else{
-        return `empate`
+        return `empate computadora: ${computadora} puntos usuario ${usuario}`
     }
 
 
@@ -106,16 +106,10 @@ function playGame(){
 
    
 
-    
-
-    
-
-    
-
-
-
 
 }
+
+playGame()
 
 
 
