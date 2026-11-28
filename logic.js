@@ -5,7 +5,7 @@ function getUserValue(){
 }
 
 function getComputerValue(){
-    let option = Math.floor(Math.random() * 2) // 0 = piedra, 1 = papel, 2 = tijera
+    let option = Math.floor(Math.random() * 3) // 0 = piedra, 1 = papel, 2 = tijera
     return String(option)
     
 }
@@ -20,7 +20,7 @@ function playRound(userInput, compuInput){
     }
 
     //usuario gana 
-    else if((compuInput === `0` && userInput === `papel`) || (compuInput === `1` && userInput === `Tijeras`) || (compuInput === `2` && userInput === `piedra`)){
+    else if((compuInput === `0` && userInput === `papel`) || (compuInput === `1` && userInput === `tijeras`) || (compuInput === `2` && userInput === `piedra`)){
         alert(`Usuario gana`)
         return `usuario`
     }
@@ -36,7 +36,7 @@ function getWinner(usuario, computadora){
     }
 
     else if(usuario < computadora){
-        alert(`usuario gano. [usuario: ${usuario} puntos] [computadora: ${computadora} puntos]`)
+        alert(`Computadora gano. [usuario: ${usuario} puntos] [computadora: ${computadora} puntos]`)
     }
 
     else{
@@ -50,8 +50,8 @@ function playGame(){
     let computadora = 0
 
     for (let i=1; i<=5; i++){
-        let ganador = playRound(userInput(), compuInput())
-        
+        let ganador = playRound(getUserValue(), getComputerValue())        
+
         if (ganador === `computadora`){
             computadora += 1
         }
@@ -62,9 +62,6 @@ function playGame(){
     }
 
     getWinner(usuario, computadora)
-
-   
-
 
 }
 
