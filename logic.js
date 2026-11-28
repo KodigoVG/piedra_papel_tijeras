@@ -4,6 +4,10 @@ function getUserValue(){
 
 }
 
-
+function getComputerValue(){
+    let option = Math.floor(Math.random() * 2) // 
+    return option
+    
+}
 
 
