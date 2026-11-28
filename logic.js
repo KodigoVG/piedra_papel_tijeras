@@ -20,13 +20,14 @@ function playRound(userInput, compuInput){
     }
 
     //usuario gana 
-    else if((compuInput === `0` && userInput === `papel`) || (compuInput === `1` && userInput === `tijeras`) || (compuInput === `2` && userInput === `piedra`)){
+    else if((compuInput === `0` && userInput === `papel`) || (compuInput === `1` && userInput === `tijera`) || (compuInput === `2` && userInput === `piedra`)){
         alert(`Usuario gana`)
         return `usuario`
     }
 
     else{
         alert(`Empate`)
+        return `empate`
     }
 }
 
