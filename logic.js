@@ -1,1 +1,9 @@
-console.log("Mi name is E")
+function getUserValue(){
+    let option = prompt(`Elige tu opcion: piedra, papel o tijera`)
+    return option
+
+}
+
+
+
+
