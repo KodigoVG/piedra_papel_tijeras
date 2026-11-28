@@ -31,70 +31,17 @@ function playRound(userInput, compuInput){
 }
 
 function getWinner(usuario, computadora){
-
-    // Primera ejecucion
-    if (playRound(getUserValue(), getComputerValue()) === `computadora`){
-        computadora += 1
-
-    }
-
-    else if (playRound(getUserValue(), getComputerValue()) === `usuario`){
-        usuario += 1
-    }
-
-
-    // Segunda ejecucion
-    if (playRound(getUserValue(), getComputerValue()) === `computadora`){
-        computadora += 1
-
-    }
-
-    else if (playRound(getUserValue(), getComputerValue()) === `usuario`){
-        usuario += 1
-    }
-
-    // Tercera ejecucion
-    if (playRound(getUserValue(), getComputerValue()) === `computadora`){
-        computadora += 1
-
-    }
-
-    else if (playRound(getUserValue(), getComputerValue()) === `usuario`){
-        usuario += 1
-    }
-
-    // Cuarta ejecucion
-    if (playRound(getUserValue(), getComputerValue()) === `computadora`){
-        computadora += 1
-
-    }
-
-    else if (playRound(getUserValue(), getComputerValue()) === `usuario`){
-        usuario += 1
-    }
-
-    // Quinta ejecucion
-    if (playRound(getUserValue(), getComputerValue()) === `computadora`){
-        computadora += 1
-
-    }
-
-    else if (playRound(getUserValue(), getComputerValue()) === `usuario`){
-        usuario += 1
-    }
-
     if (usuario > computadora){
-        return `Gano el usuario. computadora: ${computadora} puntos usuario ${usuario}`
+        alert(`usuario gano. [usuario: ${usuario} puntos] [computadora: ${computadora} puntos]`)
     }
 
-    else if (usuario < computadora){
-        return `Gano la computadora computadora: ${computadora} puntos usuario ${usuario}`
+    else if(usuario < computadora){
+        alert(`usuario gano. [usuario: ${usuario} puntos] [computadora: ${computadora} puntos]`)
     }
 
     else{
-        return `empate computadora: ${computadora} puntos usuario ${usuario}`
+        alert(`empate`)
     }
-
 
 }
 
@@ -102,7 +49,19 @@ function playGame(){
     let usuario = 0
     let computadora = 0
 
-    alert(getWinner(usuario, computadora))
+    for (let i=1; i<=5; i++){
+        let ganador = playRound(userInput(), compuInput())
+        
+        if (ganador === `computadora`){
+            computadora += 1
+        }
+
+        else if (ganador === `usuario`){
+            usuario += 1
+        }
+    }
+
+    getWinner(usuario, computadora)
 
    
 
